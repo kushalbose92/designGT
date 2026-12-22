@@ -1,0 +1,6 @@
+panel,model,series,x,y,se
+,PE at input + after every layer (pe_out),loc,0,1,0
+,PE at input + after every layer (pe_out),loc,1,0.534089,0.000330834
+,PE at input + after every layer (pe_out),loc,2,0.284661,0.000296745
+,PE at input + after every layer (pe_out),loc,3,0.166704,0.000170254
+,PE at input + after every layer (pe_out),loc,4,0.100354,0.000118189

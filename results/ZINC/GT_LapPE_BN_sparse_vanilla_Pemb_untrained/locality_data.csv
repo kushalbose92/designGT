@@ -1,0 +1,12 @@
+panel,model,series,x,y,se
+,"PE at input (vanilla), untrained",loc,0,1,0
+,"PE at input (vanilla), untrained",loc,1,0.741666,3.86819e-05
+,"PE at input (vanilla), untrained",loc,2,0.648521,0.000107455
+,"PE at input (vanilla), untrained",loc,3,0.586738,0.000156193
+,"PE at input (vanilla), untrained",loc,4,0.542826,0.000187792
+,"PE at input (vanilla), untrained",loc,5,0.506258,0.000229678
+,"PE at input (vanilla), untrained",loc,6,0.474464,0.000261553
+,"PE at input (vanilla), untrained",loc,7,0.445626,0.000294251
+,"PE at input (vanilla), untrained",loc,8,0.422962,0.000314818
+,"PE at input (vanilla), untrained",loc,9,0.397673,0.000345645
+,"PE at input (vanilla), untrained",loc,10,0.378584,0.000382314

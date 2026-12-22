@@ -1,0 +1,42 @@
+{
+  "dataset": "CIFAR10",
+  "config": "CIFAR_LapPE_BN.json",
+  "model": "vanilla",
+  "name": "GT_LapPE_BN_sparse_vanilla_Pemb_Xemb",
+  "checkpoint": "out/CIFAR10_vanilla_pe_sensitivity/checkpoints/GraphTransformer_CIFAR10_GPU0_00h40m57s_on_Dec_19_2026/RUN_/epoch_118.pkl",
+  "untrained": false,
+  "seed": 0,
+  "lwi": false,
+  "pe_out": false,
+  "er": false,
+  "full_graph": false,
+  "layer_norm": false,
+  "batch_norm": true,
+  "residual": true,
+  "n_layers": 4,
+  "hidden_dim": 64,
+  "pos_enc_dim": 6,
+  "norm": "fro",
+  "test_graphs_used": 1000,
+  "test_graphs_total": 10000,
+  "num_target_nodes": 200,
+  "targets_sampled": false,
+  "test_acc_used": 63.4,
+  "test_acc": 65.58,
+  "pe_leaf": "transformed PE P = embedding_p(p), d-dim",
+  "feature_leaf": "output of embedding_h (d-dim)",
+  "hidden_state": "h^(l): input of layer l+1, or the readout input (after the pe_out addition)",
+  "checks": {
+    "layer0_self_err": 0.0,
+    "layer0_offdiag_max": 0.0,
+    "locality_max": 0.0,
+    "graphs_nonzero": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ]
+  },
+  "raw_layout": "S_flat/F_flat: per graph [L+1, T, n]; D_flat: per graph [T, n]"
+}

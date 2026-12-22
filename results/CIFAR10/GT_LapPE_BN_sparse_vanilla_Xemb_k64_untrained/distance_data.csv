@@ -1,0 +1,16 @@
+panel,model,series,x,y,se
+,"PE at input (vanilla), untrained",layer 0,0,4.61337,6.66746e-08
+,"PE at input (vanilla), untrained",layer 1,0,4.74879,0.000352321
+,"PE at input (vanilla), untrained",layer 1,1,0.165193,0.000130472
+,"PE at input (vanilla), untrained",layer 2,0,4.83994,0.000362897
+,"PE at input (vanilla), untrained",layer 2,1,0.251262,0.000174635
+,"PE at input (vanilla), untrained",layer 2,2,0.012503,2.95306e-05
+,"PE at input (vanilla), untrained",layer 3,0,4.97407,0.000595392
+,"PE at input (vanilla), untrained",layer 3,1,0.315515,0.000206739
+,"PE at input (vanilla), untrained",layer 3,2,0.0240803,5.32138e-05
+,"PE at input (vanilla), untrained",layer 3,3,0.000912318,3.59864e-06
+,"PE at input (vanilla), untrained",layer 4,0,5.13405,0.000672762
+,"PE at input (vanilla), untrained",layer 4,1,0.373071,0.000235621
+,"PE at input (vanilla), untrained",layer 4,2,0.0343138,7.50545e-05
+,"PE at input (vanilla), untrained",layer 4,3,0.00196144,7.29093e-06
+,"PE at input (vanilla), untrained",layer 4,4,5.98351e-05,4.1851e-07

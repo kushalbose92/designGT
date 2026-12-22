@@ -1,0 +1,31 @@
+panel,model,series,x,y,se
+PE at input (vanilla),PE at input (vanilla),layer 0,0,2.10601,4.26173e-09
+PE at input (vanilla),PE at input (vanilla),layer 1,0,1.00655,0.000290804
+PE at input (vanilla),PE at input (vanilla),layer 1,1,0.0924156,0.000158984
+PE at input (vanilla),PE at input (vanilla),layer 2,0,0.957544,0.00121703
+PE at input (vanilla),PE at input (vanilla),layer 2,1,0.227907,0.000449309
+PE at input (vanilla),PE at input (vanilla),layer 2,2,0.0349756,9.07508e-05
+PE at input (vanilla),PE at input (vanilla),layer 3,0,1.32769,0.00418959
+PE at input (vanilla),PE at input (vanilla),layer 3,1,0.489798,0.00173732
+PE at input (vanilla),PE at input (vanilla),layer 3,2,0.124271,0.000472154
+PE at input (vanilla),PE at input (vanilla),layer 3,3,0.0149966,6.29465e-05
+PE at input (vanilla),PE at input (vanilla),layer 4,0,4.43976,0.0315746
+PE at input (vanilla),PE at input (vanilla),layer 4,1,2.14176,0.0150212
+PE at input (vanilla),PE at input (vanilla),layer 4,2,0.771987,0.00517658
+PE at input (vanilla),PE at input (vanilla),layer 4,3,0.157445,0.00104246
+PE at input (vanilla),PE at input (vanilla),layer 4,4,0.0160887,0.000110154
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 0,0,1.19186,4.83819e-09
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 1,0,1.8204,9.39103e-05
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 1,1,0.0871019,0.000110243
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 2,0,2.0804,0.000871961
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 2,1,0.26133,0.00053791
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 2,2,0.0350757,8.28018e-05
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 3,0,2.65742,0.00386351
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 3,1,0.612248,0.00190257
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 3,2,0.139578,0.000478233
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 3,3,0.014988,5.48756e-05
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 4,0,6.51278,0.0410154
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 4,1,2.80598,0.0182642
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 4,2,0.946062,0.00574717
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 4,3,0.177775,0.00105161
+PE at input + after every layer (pe_out),PE at input + after every layer (pe_out),layer 4,4,0.0164709,9.72175e-05

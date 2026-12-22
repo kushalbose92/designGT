@@ -1,0 +1,6 @@
+panel,model,series,x,y,se
+,PE at input + after every layer (pe_out),rho,0,0.141276,5.20462e-10
+,PE at input + after every layer (pe_out),rho,1,0.0177404,1.89341e-05
+,PE at input + after every layer (pe_out),rho,2,0.0119293,2.1438e-05
+,PE at input + after every layer (pe_out),rho,3,0.0108031,2.5603e-05
+,PE at input + after every layer (pe_out),rho,4,0.0106342,2.72948e-05

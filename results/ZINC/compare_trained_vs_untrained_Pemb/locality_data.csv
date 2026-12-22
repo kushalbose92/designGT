@@ -1,0 +1,45 @@
+panel,model,series,x,y,se
+,PE at input (vanilla),loc,0,1,0
+,PE at input (vanilla),loc,1,0.619367,0.000194049
+,PE at input (vanilla),loc,2,0.42931,0.000287465
+,PE at input (vanilla),loc,3,0.309623,0.00030789
+,PE at input (vanilla),loc,4,0.245032,0.000345085
+,PE at input (vanilla),loc,5,0.21135,0.000365083
+,PE at input (vanilla),loc,6,0.187697,0.000401966
+,PE at input (vanilla),loc,7,0.176643,0.000467475
+,PE at input (vanilla),loc,8,0.169352,0.000505432
+,PE at input (vanilla),loc,9,0.168525,0.000525874
+,PE at input (vanilla),loc,10,0.168318,0.000482032
+,PE at input + after every layer (pe_out),loc,0,1,0
+,PE at input + after every layer (pe_out),loc,1,0.726633,0.000215611
+,PE at input + after every layer (pe_out),loc,2,0.572864,0.000386553
+,PE at input + after every layer (pe_out),loc,3,0.456555,0.000509207
+,PE at input + after every layer (pe_out),loc,4,0.401771,0.000518579
+,PE at input + after every layer (pe_out),loc,5,0.383524,0.000486079
+,PE at input + after every layer (pe_out),loc,6,0.37095,0.000542143
+,PE at input + after every layer (pe_out),loc,7,0.372655,0.000654292
+,PE at input + after every layer (pe_out),loc,8,0.384,0.000761596
+,PE at input + after every layer (pe_out),loc,9,0.387405,0.000878425
+,PE at input + after every layer (pe_out),loc,10,0.375338,0.00088386
+,"PE at input (vanilla), untrained",loc,0,1,0
+,"PE at input (vanilla), untrained",loc,1,0.741666,3.86819e-05
+,"PE at input (vanilla), untrained",loc,2,0.648521,0.000107455
+,"PE at input (vanilla), untrained",loc,3,0.586738,0.000156193
+,"PE at input (vanilla), untrained",loc,4,0.542826,0.000187792
+,"PE at input (vanilla), untrained",loc,5,0.506258,0.000229678
+,"PE at input (vanilla), untrained",loc,6,0.474464,0.000261553
+,"PE at input (vanilla), untrained",loc,7,0.445626,0.000294251
+,"PE at input (vanilla), untrained",loc,8,0.422962,0.000314818
+,"PE at input (vanilla), untrained",loc,9,0.397673,0.000345645
+,"PE at input (vanilla), untrained",loc,10,0.378584,0.000382314
+,"PE at input + after every layer (pe_out), untrained",loc,0,1,0
+,"PE at input + after every layer (pe_out), untrained",loc,1,0.8492,2.5782e-05
+,"PE at input + after every layer (pe_out), untrained",loc,2,0.783433,5.86681e-05
+,"PE at input + after every layer (pe_out), untrained",loc,3,0.731429,0.000102004
+,"PE at input + after every layer (pe_out), untrained",loc,4,0.689275,0.00014406
+,"PE at input + after every layer (pe_out), untrained",loc,5,0.654909,0.000176273
+,"PE at input + after every layer (pe_out), untrained",loc,6,0.614462,0.000283897
+,"PE at input + after every layer (pe_out), untrained",loc,7,0.5804,0.000327274
+,"PE at input + after every layer (pe_out), untrained",loc,8,0.544248,0.000438999
+,"PE at input + after every layer (pe_out), untrained",loc,9,0.503658,0.000539486
+,"PE at input + after every layer (pe_out), untrained",loc,10,0.471943,0.00062754

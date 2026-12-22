@@ -1,0 +1,29 @@
+#common
+**/*.DS_Store
+**/*.ipynb_checkpoints/
+**/__pycache__
+out/
+
+gmail.py
+
+#SBM datasets
+data/SBMs/*.pkl
+
+#ZINC dataset
+data/molecules/*.pkl
+data/molecules/*.pickle
+data/molecules/*.zip
+data/molecules/zinc-full/*.pkl
+
+dataset/
+
+
+# PE-sensitivity raw arrays (too large for GitHub; plots + *_data.csv + plot_data.json are kept)
+results/**/raw.npz
+results/**/S_layer*.npy
+
+# Slurm logs and scratch files
+myjob_*
+*.out
+*.err
+Untitled-1

@@ -1,0 +1,21 @@
+panel,model,series,x,y,se
+raw,PE at input + after every layer (pe_out),self,0,1.19186,7.82929e-09
+raw,PE at input + after every layer (pe_out),self,1,1.8204,9.39105e-05
+raw,PE at input + after every layer (pe_out),self,2,2.0804,0.000871961
+raw,PE at input + after every layer (pe_out),self,3,2.65742,0.00386351
+raw,PE at input + after every layer (pe_out),self,4,6.51278,0.0410154
+raw,PE at input + after every layer (pe_out),total,0,1.19186,4.83819e-09
+raw,PE at input + after every layer (pe_out),total,1,2.6569,0.00116398
+raw,PE at input + after every layer (pe_out),total,2,5.18854,0.00728564
+raw,PE at input + after every layer (pe_out),total,3,11.2426,0.0308885
+raw,PE at input + after every layer (pe_out),total,4,53.821,0.335993
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,0,1,6.56899e-09
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,1,1.52737,7.87935e-05
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,2,1.74551,0.000731599
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,3,2.22965,0.00324159
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,4,5.46441,0.0344131
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,0,1,4.05938e-09
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,1,2.22921,0.000976615
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,2,4.35333,0.00611285
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,3,9.43284,0.0259163
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,4,45.1573,0.281907

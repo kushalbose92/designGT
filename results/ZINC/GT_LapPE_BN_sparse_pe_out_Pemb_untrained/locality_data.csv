@@ -1,0 +1,12 @@
+panel,model,series,x,y,se
+,"PE at input + after every layer (pe_out), untrained",loc,0,1,0
+,"PE at input + after every layer (pe_out), untrained",loc,1,0.8492,2.5782e-05
+,"PE at input + after every layer (pe_out), untrained",loc,2,0.783433,5.86681e-05
+,"PE at input + after every layer (pe_out), untrained",loc,3,0.731429,0.000102004
+,"PE at input + after every layer (pe_out), untrained",loc,4,0.689275,0.00014406
+,"PE at input + after every layer (pe_out), untrained",loc,5,0.654909,0.000176273
+,"PE at input + after every layer (pe_out), untrained",loc,6,0.614462,0.000283897
+,"PE at input + after every layer (pe_out), untrained",loc,7,0.5804,0.000327274
+,"PE at input + after every layer (pe_out), untrained",loc,8,0.544248,0.000438999
+,"PE at input + after every layer (pe_out), untrained",loc,9,0.503658,0.000539486
+,"PE at input + after every layer (pe_out), untrained",loc,10,0.471943,0.00062754

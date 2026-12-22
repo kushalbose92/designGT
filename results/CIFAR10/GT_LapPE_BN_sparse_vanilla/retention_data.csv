@@ -1,0 +1,21 @@
+panel,model,series,x,y,se
+raw,PE at input (vanilla),self,0,1.2079,2.08286e-09
+raw,PE at input (vanilla),self,1,1.42566,0.000255424
+raw,PE at input (vanilla),self,2,1.28432,0.00136621
+raw,PE at input (vanilla),self,3,1.65618,0.00525105
+raw,PE at input (vanilla),self,4,4.79358,0.0365481
+raw,PE at input (vanilla),total,0,1.2079,2.86114e-09
+raw,PE at input (vanilla),total,1,2.55458,0.00108663
+raw,PE at input (vanilla),total,2,4.88018,0.009439
+raw,PE at input (vanilla),total,3,10.3127,0.0365791
+raw,PE at input (vanilla),total,4,48.7574,0.327878
+normalised by layer 0,PE at input (vanilla),self_norm,0,1,1.72436e-09
+normalised by layer 0,PE at input (vanilla),self_norm,1,1.18028,0.000211462
+normalised by layer 0,PE at input (vanilla),self_norm,2,1.06326,0.00113106
+normalised by layer 0,PE at input (vanilla),self_norm,3,1.37113,0.00434726
+normalised by layer 0,PE at input (vanilla),self_norm,4,3.96852,0.0302576
+normalised by layer 0,PE at input (vanilla),total_norm,0,1,2.36869e-09
+normalised by layer 0,PE at input (vanilla),total_norm,1,2.1149,0.000899607
+normalised by layer 0,PE at input (vanilla),total_norm,2,4.04022,0.0078144
+normalised by layer 0,PE at input (vanilla),total_norm,3,8.53774,0.0302833
+normalised by layer 0,PE at input (vanilla),total_norm,4,40.3655,0.271445

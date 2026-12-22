@@ -1,0 +1,23 @@
+panel,model,series,x,y,se
+,PE at input (vanilla),loc,0,1,0
+,PE at input (vanilla),loc,1,0.538064,0.000147353
+,PE at input (vanilla),loc,2,0.389036,0.000196718
+,PE at input (vanilla),loc,3,0.302499,0.000247702
+,PE at input (vanilla),loc,4,0.246604,0.000296433
+,PE at input (vanilla),loc,5,0.21533,0.000320152
+,PE at input (vanilla),loc,6,0.198085,0.000340983
+,PE at input (vanilla),loc,7,0.185909,0.000345102
+,PE at input (vanilla),loc,8,0.179816,0.000350446
+,PE at input (vanilla),loc,9,0.175808,0.000360352
+,PE at input (vanilla),loc,10,0.166901,0.000348251
+,PE at input + after every layer (pe_out),loc,0,1,0
+,PE at input + after every layer (pe_out),loc,1,0.752888,0.000178283
+,PE at input + after every layer (pe_out),loc,2,0.596727,0.000408316
+,PE at input + after every layer (pe_out),loc,3,0.501588,0.000462531
+,PE at input + after every layer (pe_out),loc,4,0.432214,0.000496477
+,PE at input + after every layer (pe_out),loc,5,0.397368,0.000519355
+,PE at input + after every layer (pe_out),loc,6,0.391133,0.000592286
+,PE at input + after every layer (pe_out),loc,7,0.388618,0.000605559
+,PE at input + after every layer (pe_out),loc,8,0.370429,0.000550045
+,PE at input + after every layer (pe_out),loc,9,0.3689,0.000600445
+,PE at input + after every layer (pe_out),loc,10,0.347695,0.000634374

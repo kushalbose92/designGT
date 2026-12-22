@@ -1,0 +1,7 @@
+PASS test_layer0
+PASS test_finite_differences
+PASS test_locality
+PASS test_detach_guard
+PASS test_determinism
+PASS test_hooks_do_not_change_forward
+device: cuda

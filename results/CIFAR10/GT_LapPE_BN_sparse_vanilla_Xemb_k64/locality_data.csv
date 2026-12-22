@@ -1,0 +1,6 @@
+panel,model,series,x,y,se
+,PE at input (vanilla),loc,0,1,0
+,PE at input (vanilla),loc,1,0.533078,0.000419633
+,PE at input (vanilla),loc,2,0.257811,0.000236489
+,PE at input (vanilla),loc,3,0.157739,0.000169988
+,PE at input (vanilla),loc,4,0.104365,0.000121237

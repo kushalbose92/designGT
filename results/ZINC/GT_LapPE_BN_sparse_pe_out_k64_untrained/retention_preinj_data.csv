@@ -1,0 +1,45 @@
+panel,model,series,x,y,se
+raw,"PE at input + after every layer (pe_out), untrained",self,0,4.62579,0
+raw,"PE at input + after every layer (pe_out), untrained",self,1,4.74272,0.000303621
+raw,"PE at input + after every layer (pe_out), untrained",self,2,9.5923,0.000599566
+raw,"PE at input + after every layer (pe_out), untrained",self,3,14.5357,0.0010592
+raw,"PE at input + after every layer (pe_out), untrained",self,4,19.6092,0.00164492
+raw,"PE at input + after every layer (pe_out), untrained",self,5,24.6114,0.0028374
+raw,"PE at input + after every layer (pe_out), untrained",self,6,29.8872,0.00315319
+raw,"PE at input + after every layer (pe_out), untrained",self,7,35.6301,0.0029584
+raw,"PE at input + after every layer (pe_out), untrained",self,8,40.9023,0.0045412
+raw,"PE at input + after every layer (pe_out), untrained",self,9,46.5847,0.00684448
+raw,"PE at input + after every layer (pe_out), untrained",self,10,52.2322,0.00810154
+raw,"PE at input + after every layer (pe_out), untrained",total,0,4.62579,0
+raw,"PE at input + after every layer (pe_out), untrained",total,1,6.3066,0.000529932
+raw,"PE at input + after every layer (pe_out), untrained",total,2,13.4042,0.00141355
+raw,"PE at input + after every layer (pe_out), untrained",total,3,21.5323,0.00367152
+raw,"PE at input + after every layer (pe_out), untrained",total,4,30.1565,0.00625674
+raw,"PE at input + after every layer (pe_out), untrained",total,5,39.7044,0.00958776
+raw,"PE at input + after every layer (pe_out), untrained",total,6,49.9716,0.014088
+raw,"PE at input + after every layer (pe_out), untrained",total,7,62.2257,0.0224576
+raw,"PE at input + after every layer (pe_out), untrained",total,8,74.2675,0.0320948
+raw,"PE at input + after every layer (pe_out), untrained",total,9,87.9171,0.0466708
+raw,"PE at input + after every layer (pe_out), untrained",total,10,103.092,0.0681394
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,0,1,0
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,1,1.02528,6.56365e-05
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,2,2.07365,0.000129614
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,3,3.14232,0.000228978
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,4,4.2391,0.000355598
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,5,5.32047,0.000613386
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,6,6.46099,0.000681653
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,7,7.70248,0.000639543
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,8,8.84221,0.000981712
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,9,10.0706,0.00147963
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,10,11.2915,0.00175138
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,0,1,0
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,1,1.36336,0.00011456
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,2,2.89771,0.00030558
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,3,4.65483,0.000793705
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,4,6.51921,0.00135258
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,5,8.58326,0.00207267
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,6,10.8028,0.00304554
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,7,13.4519,0.00485486
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,8,16.0551,0.00693822
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,9,19.0058,0.0100893
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,10,22.2864,0.0147303

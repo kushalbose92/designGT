@@ -1,0 +1,31 @@
+panel,model,series,x,y,se
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 0,0,4.61337,6.66746e-08
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 1,0,4.74879,0.000352321
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 1,1,0.165193,0.000130472
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 2,0,4.83994,0.000362897
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 2,1,0.251262,0.000174635
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 2,2,0.012503,2.95306e-05
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 3,0,4.97407,0.000595392
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 3,1,0.315515,0.000206739
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 3,2,0.0240803,5.32138e-05
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 3,3,0.000912318,3.59864e-06
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 4,0,5.13405,0.000672762
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 4,1,0.373071,0.000235621
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 4,2,0.0343138,7.50545e-05
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 4,3,0.00196144,7.29093e-06
+"PE at input (vanilla), untrained","PE at input (vanilla), untrained",layer 4,4,5.98351e-05,4.1851e-07
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 0,0,4.61337,6.66746e-08
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 1,0,9.29856,0.00033647
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 1,1,0.165193,0.000130472
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 2,0,14.006,0.000460348
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 2,1,0.389083,0.000281479
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 2,2,0.0124799,2.9434e-05
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 3,0,18.8815,0.00110048
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 3,1,0.650304,0.000449894
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 3,2,0.0336652,7.57702e-05
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 3,3,0.000910579,3.58556e-06
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 4,0,23.9368,0.00111702
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 4,1,0.955209,0.000649003
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 4,2,0.0603081,0.000133771
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 4,3,0.00252248,9.43344e-06
+"PE at input + after every layer (pe_out), untrained","PE at input + after every layer (pe_out), untrained",layer 4,4,5.95497e-05,4.1561e-07

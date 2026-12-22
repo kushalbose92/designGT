@@ -1,0 +1,16 @@
+panel,model,series,x,y,se
+,PE at input (vanilla),layer 0,0,8,0
+,PE at input (vanilla),layer 1,0,34.2293,0.0336108
+,PE at input (vanilla),layer 1,1,3.33053,0.00344417
+,PE at input (vanilla),layer 2,0,55.0635,0.0993893
+,PE at input (vanilla),layer 2,1,12.2048,0.0238192
+,PE at input (vanilla),layer 2,2,1.36582,0.00338141
+,PE at input (vanilla),layer 3,0,81.6928,0.221627
+,PE at input (vanilla),layer 3,1,27.3972,0.0782174
+,PE at input (vanilla),layer 3,2,5.89238,0.018725
+,PE at input (vanilla),layer 3,3,0.519787,0.00199675
+,PE at input (vanilla),layer 4,0,241.594,1.53813
+,PE at input (vanilla),layer 4,1,119.653,0.699192
+,PE at input (vanilla),layer 4,2,39.9522,0.219852
+,PE at input (vanilla),layer 4,3,6.84377,0.0386987
+,PE at input (vanilla),layer 4,4,0.524064,0.00330903

@@ -1,0 +1,6 @@
+panel,model,series,x,y,se
+,"PE at input (vanilla), untrained",rho,0,0.365752,2.3917e-09
+,"PE at input (vanilla), untrained",rho,1,0.364736,9.10989e-06
+,"PE at input (vanilla), untrained",rho,2,0.366903,1.31178e-05
+,"PE at input (vanilla), untrained",rho,3,0.366291,1.32327e-05
+,"PE at input (vanilla), untrained",rho,4,0.365231,1.57621e-05

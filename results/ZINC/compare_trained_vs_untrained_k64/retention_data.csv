@@ -1,0 +1,177 @@
+panel,model,series,x,y,se
+raw,PE at input (vanilla),self,0,5.91252,0
+raw,PE at input (vanilla),self,1,6.98348,0.00286564
+raw,PE at input (vanilla),self,2,5.16775,0.00376657
+raw,PE at input (vanilla),self,3,4.21672,0.0057946
+raw,PE at input (vanilla),self,4,3.64292,0.00690176
+raw,PE at input (vanilla),self,5,3.47974,0.00824654
+raw,PE at input (vanilla),self,6,3.12229,0.00955269
+raw,PE at input (vanilla),self,7,2.55056,0.00979604
+raw,PE at input (vanilla),self,8,2.42876,0.0119341
+raw,PE at input (vanilla),self,9,2.33452,0.0150513
+raw,PE at input (vanilla),self,10,2.86604,0.0203033
+raw,PE at input (vanilla),total,0,5.91252,9.31733e-09
+raw,PE at input (vanilla),total,1,12.979,0.00538971
+raw,PE at input (vanilla),total,2,13.3303,0.0133457
+raw,PE at input (vanilla),total,3,14.0635,0.0224169
+raw,PE at input (vanilla),total,4,14.9825,0.0305759
+raw,PE at input (vanilla),total,5,16.3907,0.0422088
+raw,PE at input (vanilla),total,6,15.9917,0.0557085
+raw,PE at input (vanilla),total,7,13.8973,0.0593929
+raw,PE at input (vanilla),total,8,13.6313,0.0785351
+raw,PE at input (vanilla),total,9,13.441,0.106823
+raw,PE at input (vanilla),total,10,17.4012,0.14171
+raw,PE at input + after every layer (pe_out),self,0,4.10263,1.50788e-08
+raw,PE at input + after every layer (pe_out),self,1,7.7136,0.000365425
+raw,PE at input + after every layer (pe_out),self,2,8.6976,0.000731298
+raw,PE at input + after every layer (pe_out),self,3,9.58911,0.00170146
+raw,PE at input + after every layer (pe_out),self,4,10,0.0026912
+raw,PE at input + after every layer (pe_out),self,5,10.9508,0.00448772
+raw,PE at input + after every layer (pe_out),self,6,10.6387,0.008497
+raw,PE at input + after every layer (pe_out),self,7,12.1043,0.0104011
+raw,PE at input + after every layer (pe_out),self,8,13.1427,0.013663
+raw,PE at input + after every layer (pe_out),self,9,11.5831,0.0166931
+raw,PE at input + after every layer (pe_out),self,10,13.7653,0.0260062
+raw,PE at input + after every layer (pe_out),total,0,4.10263,1.1698e-08
+raw,PE at input + after every layer (pe_out),total,1,10.2544,0.00220484
+raw,PE at input + after every layer (pe_out),total,2,14.6619,0.0100912
+raw,PE at input + after every layer (pe_out),total,3,19.3253,0.0191717
+raw,PE at input + after every layer (pe_out),total,4,23.4828,0.0301732
+raw,PE at input + after every layer (pe_out),total,5,28.1207,0.0469263
+raw,PE at input + after every layer (pe_out),total,6,27.8488,0.0661106
+raw,PE at input + after every layer (pe_out),total,7,31.7854,0.0885701
+raw,PE at input + after every layer (pe_out),total,8,36.0699,0.100557
+raw,PE at input + after every layer (pe_out),total,9,32.1557,0.114733
+raw,PE at input + after every layer (pe_out),total,10,40.6523,0.170257
+raw,"PE at input (vanilla), untrained",self,0,4.62579,0
+raw,"PE at input (vanilla), untrained",self,1,4.74272,0.000303621
+raw,"PE at input (vanilla), untrained",self,2,4.89219,0.000376506
+raw,"PE at input (vanilla), untrained",self,3,5.05244,0.000547996
+raw,"PE at input (vanilla), untrained",self,4,5.22212,0.000839973
+raw,"PE at input (vanilla), untrained",self,5,5.36369,0.00131225
+raw,"PE at input (vanilla), untrained",self,6,5.54142,0.00157632
+raw,"PE at input (vanilla), untrained",self,7,5.78738,0.0018332
+raw,"PE at input (vanilla), untrained",self,8,5.95456,0.00219576
+raw,"PE at input (vanilla), untrained",self,9,6.16529,0.00280612
+raw,"PE at input (vanilla), untrained",self,10,6.36352,0.00304259
+raw,"PE at input (vanilla), untrained",total,0,4.62579,0
+raw,"PE at input (vanilla), untrained",total,1,6.3066,0.000529931
+raw,"PE at input (vanilla), untrained",total,2,7.44963,0.00110275
+raw,"PE at input (vanilla), untrained",total,3,8.52543,0.00223645
+raw,"PE at input (vanilla), untrained",total,4,9.49343,0.00318429
+raw,"PE at input (vanilla), untrained",total,5,10.4957,0.0044449
+raw,"PE at input (vanilla), untrained",total,6,11.5232,0.00538622
+raw,"PE at input (vanilla), untrained",total,7,12.7937,0.00703491
+raw,"PE at input (vanilla), untrained",total,8,13.8691,0.00849943
+raw,"PE at input (vanilla), untrained",total,9,15.1092,0.00999391
+raw,"PE at input (vanilla), untrained",total,10,16.4179,0.01195
+raw,"PE at input + after every layer (pe_out), untrained",self,0,4.62579,0
+raw,"PE at input + after every layer (pe_out), untrained",self,1,9.30941,0.000287473
+raw,"PE at input + after every layer (pe_out), untrained",self,2,14.1229,0.00055165
+raw,"PE at input + after every layer (pe_out), untrained",self,3,19.0136,0.00102869
+raw,"PE at input + after every layer (pe_out), untrained",self,4,24.0293,0.00155798
+raw,"PE at input + after every layer (pe_out), untrained",self,5,28.9889,0.00261807
+raw,"PE at input + after every layer (pe_out), untrained",self,6,34.2103,0.00301828
+raw,"PE at input + after every layer (pe_out), untrained",self,7,39.8839,0.00286885
+raw,"PE at input + after every layer (pe_out), untrained",self,8,45.1203,0.00446404
+raw,"PE at input + after every layer (pe_out), untrained",self,9,50.7637,0.00667279
+raw,"PE at input + after every layer (pe_out), untrained",self,10,56.3594,0.00784153
+raw,"PE at input + after every layer (pe_out), untrained",total,0,4.62579,0
+raw,"PE at input + after every layer (pe_out), untrained",total,1,10.8733,0.000506301
+raw,"PE at input + after every layer (pe_out), untrained",total,2,17.9348,0.00137787
+raw,"PE at input + after every layer (pe_out), untrained",total,3,26.0102,0.00365696
+raw,"PE at input + after every layer (pe_out), untrained",total,4,34.5766,0.00623332
+raw,"PE at input + after every layer (pe_out), untrained",total,5,44.0819,0.00953544
+raw,"PE at input + after every layer (pe_out), untrained",total,6,54.2948,0.0141402
+raw,"PE at input + after every layer (pe_out), untrained",total,7,66.4795,0.0225179
+raw,"PE at input + after every layer (pe_out), untrained",total,8,78.4855,0.0320936
+raw,"PE at input + after every layer (pe_out), untrained",total,9,92.0961,0.0466291
+raw,"PE at input + after every layer (pe_out), untrained",total,10,107.219,0.0680795
+normalised by layer 0,PE at input (vanilla),self_norm,0,1,0
+normalised by layer 0,PE at input (vanilla),self_norm,1,1.18113,0.000484672
+normalised by layer 0,PE at input (vanilla),self_norm,2,0.874035,0.000637049
+normalised by layer 0,PE at input (vanilla),self_norm,3,0.713185,0.000980055
+normalised by layer 0,PE at input (vanilla),self_norm,4,0.616136,0.00116731
+normalised by layer 0,PE at input (vanilla),self_norm,5,0.588537,0.00139476
+normalised by layer 0,PE at input (vanilla),self_norm,6,0.528082,0.00161567
+normalised by layer 0,PE at input (vanilla),self_norm,7,0.431383,0.00165683
+normalised by layer 0,PE at input (vanilla),self_norm,8,0.410783,0.00201845
+normalised by layer 0,PE at input (vanilla),self_norm,9,0.394843,0.00254567
+normalised by layer 0,PE at input (vanilla),self_norm,10,0.48474,0.00343395
+normalised by layer 0,PE at input (vanilla),total_norm,0,1,1.57586e-09
+normalised by layer 0,PE at input (vanilla),total_norm,1,2.19517,0.000911575
+normalised by layer 0,PE at input (vanilla),total_norm,2,2.25458,0.00225719
+normalised by layer 0,PE at input (vanilla),total_norm,3,2.3786,0.00379143
+normalised by layer 0,PE at input (vanilla),total_norm,4,2.53403,0.00517138
+normalised by layer 0,PE at input (vanilla),total_norm,5,2.7722,0.00713888
+normalised by layer 0,PE at input (vanilla),total_norm,6,2.70471,0.00942212
+normalised by layer 0,PE at input (vanilla),total_norm,7,2.35049,0.0100453
+normalised by layer 0,PE at input (vanilla),total_norm,8,2.3055,0.0132828
+normalised by layer 0,PE at input (vanilla),total_norm,9,2.27331,0.0180672
+normalised by layer 0,PE at input (vanilla),total_norm,10,2.94311,0.0239677
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,0,1,3.67541e-09
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,1,1.88016,8.90708e-05
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,2,2.12001,0.000178251
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,3,2.33731,0.000414723
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,4,2.43746,0.000655968
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,5,2.66922,0.00109386
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,6,2.59314,0.00207111
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,7,2.95037,0.00253523
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,8,3.20349,0.00333031
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,9,2.82334,0.00406887
+normalised by layer 0,PE at input + after every layer (pe_out),self_norm,10,3.35523,0.0063389
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,0,1,2.85135e-09
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,1,2.49946,0.000537421
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,2,3.57377,0.00245969
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,3,4.71046,0.00467304
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,4,5.72383,0.00735458
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,5,6.8543,0.0114381
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,6,6.78804,0.0161142
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,7,7.74756,0.0215886
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,8,8.7919,0.0245104
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,9,7.83782,0.0279657
+normalised by layer 0,PE at input + after every layer (pe_out),total_norm,10,9.90884,0.0414995
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,0,1,0
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,1,1.02528,6.56365e-05
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,2,1.05759,8.13928e-05
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,3,1.09223,0.000118465
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,4,1.12891,0.000181585
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,5,1.15952,0.000283681
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,6,1.19794,0.000340767
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,7,1.25111,0.000396301
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,8,1.28725,0.000474676
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,9,1.33281,0.000606624
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,10,1.37566,0.000657745
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,0,1,0
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,1,1.36336,0.00011456
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,2,1.61046,0.000238392
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,3,1.84302,0.000483473
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,4,2.05228,0.000688377
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,5,2.26894,0.000960895
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,6,2.49108,0.00116439
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,7,2.76573,0.0015208
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,8,2.99822,0.0018374
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,9,3.2663,0.00216047
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,10,3.54921,0.00258334
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,0,1,0
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,1,2.0125,6.21458e-05
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,2,3.05307,0.000119255
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,3,4.11035,0.000222382
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,4,5.19464,0.000336803
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,5,6.26679,0.000565973
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,6,7.39556,0.000652489
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,7,8.62206,0.000620184
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,8,9.75406,0.000965032
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,9,10.9741,0.00144252
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",self_norm,10,12.1837,0.00169518
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,0,1,0
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,1,2.35058,0.000109452
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,2,3.87712,0.000297866
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,3,5.62286,0.000790558
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,4,7.47475,0.00134751
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,5,9.52958,0.00206136
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,6,11.7374,0.00305682
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,7,14.3715,0.0048679
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,8,16.9669,0.00693797
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,9,19.9093,0.0100802
+normalised by layer 0,"PE at input + after every layer (pe_out), untrained",total_norm,10,23.1786,0.0147174

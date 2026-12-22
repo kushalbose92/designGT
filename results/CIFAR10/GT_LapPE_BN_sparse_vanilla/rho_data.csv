@@ -1,0 +1,6 @@
+panel,model,series,x,y,se
+,PE at input (vanilla),rho,0,0.186283,3.48173e-10
+,PE at input (vanilla),rho,1,0.0190191,2.0604e-05
+,PE at input (vanilla),rho,2,0.0115662,2.25693e-05
+,PE at input (vanilla),rho,3,0.0103796,2.4769e-05
+,PE at input (vanilla),rho,4,0.00996581,2.62582e-05

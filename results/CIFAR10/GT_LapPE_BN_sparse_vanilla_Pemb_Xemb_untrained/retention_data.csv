@@ -1,0 +1,21 @@
+panel,model,series,x,y,se
+raw,"PE at input (vanilla), untrained",self,0,8,0
+raw,"PE at input (vanilla), untrained",self,1,8.23083,0.00044898
+raw,"PE at input (vanilla), untrained",self,2,8.45529,0.000723166
+raw,"PE at input (vanilla), untrained",self,3,8.73305,0.0010304
+raw,"PE at input (vanilla), untrained",self,4,9.00557,0.00167905
+raw,"PE at input (vanilla), untrained",total,0,8,0
+raw,"PE at input (vanilla), untrained",total,1,10.9403,0.000639272
+raw,"PE at input (vanilla), untrained",total,2,12.8741,0.00142008
+raw,"PE at input (vanilla), untrained",total,3,14.6021,0.00240653
+raw,"PE at input (vanilla), untrained",total,4,16.4539,0.00408339
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,0,1,0
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,1,1.02885,5.61225e-05
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,2,1.05691,9.03958e-05
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,3,1.09163,0.0001288
+normalised by layer 0,"PE at input (vanilla), untrained",self_norm,4,1.1257,0.000209881
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,0,1,0
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,1,1.36754,7.9909e-05
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,2,1.60927,0.00017751
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,3,1.82526,0.000300817
+normalised by layer 0,"PE at input (vanilla), untrained",total_norm,4,2.05674,0.000510424

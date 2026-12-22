@@ -1,6 +1,6 @@
-# Design Choices for Graph Transformers
+# A Simple and Elegant Design for Graph Transformers
 
-This repository studies **how design choices for positional encodings (PEs) affect a Graph Transformer (GT)**. It is built on the Graph Transformer of Dwivedi & Bresson ([original repository](https://github.com/graphdeeplearning/graphtransformer)).
+This repository examines **how positional encoding (PE) design choices affect a Graph Transformer (GT)**. It is built on the Graph Transformer of Dwivedi & Bresson ([original repository](https://github.com/graphdeeplearning/graphtransformer)).
 
 It compares:
 
